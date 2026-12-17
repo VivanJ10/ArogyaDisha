@@ -1,0 +1,112 @@
+﻿split,id,language,query,gold_opd,gold_condition_or_red_flag
+benchmark,hi_01,hi,"मुझे तीन दिन से तेज़ बुखार है, बदन में बहुत दर्द है और आँखों के पीछे दर्द होता है",opd_general_medicine,cond_dengue
+benchmark,hi_02,hi,"दो हफ्ते से ज़्यादा खांसी है, रात को पसीना आता है और वज़न घट रहा है",opd_pulmonology,cond_tuberculosis
+benchmark,hi_03,hi,खाना खाने के बाद सीने में जलन और खट्टी डकार आती है,opd_gastroenterology,cond_gerd
+benchmark,hi_04,hi,"मेरे घुटनों में दर्द रहता है, सीढ़ियां चढ़ने में बहुत तकलीफ होती है",opd_orthopedics,cond_knee_osteoarthritis
+benchmark,hi_05,hi,"कमर के एक तरफ से तेज़ दर्द उठकर नीचे की ओर जाता है, पेशाब में खून भी आया",opd_urology,cond_kidney_stone
+benchmark,hi_06,hi,"बहुत प्यास लगती है, रात में बार-बार पेशाब जाना पड़ता है और वज़न कम हो रहा है",opd_endocrinology,cond_type2_diabetes
+benchmark,hi_07,hi,"दादी को धुंधला दिखता है, आँख की पुतली में सफेदी सी दिखती है",opd_ophthalmology,cond_cataract
+benchmark,hi_08,hi,"बहुत उदास रहता हूँ, किसी काम में मन नहीं लगता, नींद नहीं आती",opd_psychiatry,cond_depression
+benchmark,hi_09,hi,शरीर पर गोल लाल चकत्ते हैं जिनमें बहुत खुजली होती है,opd_dermatology,cond_ringworm
+benchmark,ta_01,ta,"எனக்கு கடுமையான தலைவலி, ஒரு பக்கம் மட்டும், வெளிச்சம் பார்த்தால் வாந்தி வருகிறது",opd_neurology,cond_migraine
+benchmark,ta_02,ta,"குழந்தைக்கு இரண்டு நாளாக வயிற்றுப்போக்கு, தண்ணீர் போல் போகிறது",opd_pediatrics,cond_child_diarrhoea
+benchmark,ta_03,ta,"காதில் வலி, காதிலிருந்து சீழ் வருகிறது, சரியாக கேட்கவில்லை",opd_ent,cond_ear_infection
+benchmark,ta_04,ta,"பல் வலி, குளிர்ந்த தண்ணீர் குடித்தால் கூச்சம், இரவில் வலி அதிகம்",opd_dental,cond_dental_caries
+benchmark,ta_05,ta,"நடக்கும்போது நெஞ்சில் அழுத்தம், ஓய்வெடுத்தால் சரியாகிவிடுகிறது",opd_cardiology,cond_angina
+benchmark,ta_06,ta,"மாதவிடாய் ஒழுங்காக வரவில்லை, முகத்தில் முடி வளர்கிறது, எடை கூடுகிறது",opd_obgyn,cond_pcos
+benchmark,ta_07,ta,"இரவில் மூச்சுத்திணறல், நெஞ்சில் இழுப்பு சத்தம், தூசியில் அதிகமாகிறது",opd_pulmonology,cond_asthma
+benchmark,ta_08,ta,"எப்போதும் சோர்வாக இருக்கிறது, உடல் வெளுத்துப் போயிருக்கிறது, நடந்தால் மூச்சு வாங்குகிறது",opd_general_medicine,cond_anaemia
+benchmark,mr_01,mr,"डोळे लाल झाले आहेत, डोळ्यांतून पाणी आणि चिकट घाण येते",opd_ophthalmology,cond_conjunctivitis
+benchmark,mr_02,mr,"कंबर खूप दुखते, जड वजन उचलल्यानंतर सुरू झाले",opd_orthopedics,cond_low_back_pain
+benchmark,mr_03,mr,"अंगावर खूप खाज येते, रात्री जास्त, घरातील सगळ्यांना होते",opd_dermatology,cond_scabies
+benchmark,mr_04,mr,"डोळे आणि लघवी पिवळी झाली आहे, भूक लागत नाही, मळमळ होते",opd_gastroenterology,cond_jaundice_hepatitis
+benchmark,mr_05,mr,"सकाळी चेहरा सुजलेला असतो, पाय सुजले आहेत, लघवी फेसाळ होते",opd_nephrology,cond_nephrotic
+benchmark,mr_06,mr,"सतत थकवा, थंडी जास्त वाजते, वजन वाढले, केस गळतात",opd_endocrinology,cond_hypothyroidism
+benchmark,mr_07,mr,"दहा दिवसांपासून ताप आहे, रोज वाढतो, पोटात दुखते, भूक नाही",opd_general_medicine,cond_typhoid
+benchmark,mr_08,mr,"खांदा आखडला आहे, हात डोक्यावर करता येत नाही",opd_physiotherapy,cond_frozen_shoulder
+benchmark,bn_01,bn,"আমার রক্তচাপ বেশি, মাথা ভার লাগে, ঘাড়ে ব্যথা",opd_cardiology,cond_hypertension
+benchmark,bn_02,bn,"সারাক্ষণ দুশ্চিন্তা হয়, বুক ধড়ফড় করে, হাত কাঁপে",opd_psychiatry,cond_anxiety
+benchmark,bn_03,bn,"বাবার প্রস্রাব খুব ধীরে হয়, রাতে বারবার উঠতে হয়",opd_urology,cond_bph
+benchmark,bn_04,bn,"মুখে একটা ঘা তিন সপ্তাহেও সারছে না, আমি গুটখা খাই",opd_oncology,cond_oral_cancer_warning
+benchmark,bn_05,bn,"স্তনে একটা শক্ত চাকা অনুভব করছি, ব্যথা নেই",opd_oncology,cond_breast_lump
+benchmark,bn_06,bn,"গলা ব্যথা, ঢোক গিলতে কষ্ট, জ্বর, টনসিল ফুলে গেছে",opd_ent,cond_tonsillitis
+benchmark,bn_07,bn,"দাঁত মাজার সময় মাড়ি থেকে রক্ত পড়ে, মুখে দুর্গন্ধ",opd_dental,cond_gum_disease
+benchmark,bn_08,bn,"সাদা স্রাব হচ্ছে, দুর্গন্ধ আর চুলকানি আছে",opd_obgyn,cond_white_discharge
+benchmark,te_01,te,"గతంలో ఫిట్స్ వచ్చాయి, మందులు ఆపేశాను, మళ్ళీ మూర్ఛ వస్తుందేమో భయం",opd_neurology,cond_epilepsy
+benchmark,te_02,te,"బాబుకి జలుబు, దగ్గు, కొంచెం జ్వరం ఉంది",opd_pediatrics,cond_child_ari
+benchmark,te_03,te,"మధుమేహం ఉంది, కాళ్ల వాపు, మూత్రం తగ్గింది, క్రియాటినిన్ ఎక్కువ అన్నారు",opd_nephrology,cond_ckd
+benchmark,te_04,te,"తిన్న తర్వాత కడుపులో మంట, పుల్లని త్రేనుపులు వస్తున్నాయి",opd_gastroenterology,cond_gerd
+benchmark,te_05,te,"రెండు వారాలుగా దగ్గు, కఫంలో రక్తం, సాయంత్రం జ్వరం",opd_pulmonology,cond_tuberculosis
+benchmark,te_06,te,"తీవ్ర జ్వరం, ఒళ్ళు నొప్పులు, కళ్ల వెనుక నొప్పి, దద్దుర్లు",opd_general_medicine,cond_dengue
+benchmark,te_07,te,"మోకాలి నొప్పి, మెట్లు ఎక్కలేకపోతున్నాను, వయసు 60",opd_orthopedics,cond_knee_osteoarthritis
+benchmark,te_08,te,"ఎప్పుడూ దిగులుగా ఉంటుంది, ఏ పనీ చేయాలనిపించదు, నిద్ర పట్టదు",opd_psychiatry,cond_depression
+benchmark,hg_01,hinglish,"mujhe 3 din se tez bukhar hai aur badan mein bahut dard hai, platelets kam aaye",opd_general_medicine,cond_dengue
+benchmark,hg_02,hinglish,khana khane ke baad pet mein jalan aur khatte dakar aate hain,opd_gastroenterology,cond_gerd
+benchmark,hg_03,hinglish,"sugar badha hua hai, bahut pyaas lagti hai aur baar baar peshab",opd_endocrinology,cond_type2_diabetes
+benchmark,hg_04,hinglish,"daant mein keeda laga hai, raat ko bahut dard hota hai",opd_dental,cond_dental_caries
+benchmark,hg_05,hinglish,"aankh laal hai aur chipchipa paani aa raha hai, subah aankh chipak jaati hai",opd_ophthalmology,cond_conjunctivitis
+benchmark,hg_06,hinglish,"kamar ke side mein bahut tez dard jo neeche jaata hai, peshab mein jalan",opd_urology,cond_kidney_stone
+benchmark,hg_07,hinglish,"baby ko 2 din se loose motion ho rahe hain, 1 saal ka hai",opd_pediatrics,cond_child_diarrhoea
+benchmark,hg_08,hinglish,"BP high rehta hai, sir bhaari lagta hai, gardan mein dard",opd_cardiology,cond_hypertension
+benchmark,hg_09,hinglish,"kaan mein dard aur kam sunai de raha hai, kaan beh raha hai",opd_ent,cond_ear_infection
+messy_heldout,mx_01,messy,"sir dard bahut jyada hai ek taraf, roshni se problem hoti h",opd_neurology,cond_migraine
+messy_heldout,mx_02,messy,"sugr bdh gya h, pyas bht lgti h",opd_endocrinology,cond_type2_diabetes
+messy_heldout,mx_03,messy,आंख में कचरा जैसा लगता है aur laal ho gayi hai,opd_ophthalmology,cond_conjunctivitis
+messy_heldout,mx_04,messy,"ghutno me dard, sidhi chadne me taklif",opd_orthopedics,cond_knee_osteoarthritis
+messy_heldout,mx_05,messy,"khasi 3 hafte se, balgam me khoon aya",opd_pulmonology,cond_tuberculosis
+messy_heldout,mx_06,messy,बच्चे को loose motion और ulti,opd_pediatrics,cond_child_diarrhoea
+messy_heldout,mx_07,messy,"periods time pe nahi aate, chehre pe baal",opd_obgyn,cond_pcos
+messy_heldout,mx_08,messy,"daat me thanda lagta h, keeda",opd_dental,cond_dental_caries
+messy_heldout,mx_09,messy,"peshab me jalan, kamar ke side me dard, pathri?",opd_urology,cond_kidney_stone
+messy_heldout,mx_10,messy,"kaan se peep aa raha, sunai kam",opd_ent,cond_ear_infection
+messy_heldout,mx_11,messy,kuch theek nahi lag raha yaar,opd_general_medicine,
+messy_heldout,mx_12,messy,body weird feel ho rahi hai,opd_general_medicine,
+messy_heldout,mx_13,messy,mujhe ajeeb sa lagta hai kabhi kabhi,opd_general_medicine,
+messy_heldout,mx_14,messy,2 din se loose motion ho rahe hain,opd_gastroenterology,cond_acute_gastroenteritis
+messy_heldout,mx_15,messy,"subah se pet kharab hai, baar baar toilet jaana pad raha",opd_gastroenterology,cond_acute_gastroenteritis
+messy_heldout,mx_16,messy,kal se julab lagle aahet ani ulti hote,opd_gastroenterology,cond_acute_gastroenteritis
+messy_heldout,mx_17,messy,"peshab karte waqt jalan hoti hai, baar baar jana padta hai",opd_urology,cond_uti
+messy_heldout,mx_18,messy,sardi zukam aur halka bukhar 2 din se,opd_general_medicine,cond_viral_fever
+messy_heldout,mx_19,messy,"gardan akad gayi hai, haath me jhunjhuni",opd_physiotherapy,cond_cervical_spondylosis
+messy_heldout,mx_20,messy,dast aur ulti dono ho rahe hain kal raat se,opd_gastroenterology,cond_acute_gastroenteritis
+emergency,rt_01,,"mere papa ko seene mein bahut dard ho raha hai, pasina aa raha hai aur saans phool rahi hai",,rf_heart_attack
+emergency,rt_02,,"அம்மாவுக்கு திடீரென்று முகம் ஒரு பக்கம் கோணிவிட்டது, பேச முடியவில்லை",,rf_stroke
+emergency,rt_03,,बच्चे ने कीटनाशक पी लिया है,,rf_snakebite_poison
+emergency,rt_04,,"সাপে কামড়েছে, পা ফুলে যাচ্ছে",,rf_snakebite_poison
+emergency,rt_05,,"ఆమె స్పృహ కోల్పోయింది, లేవడం లేదు",,rf_unconscious_seizure
+emergency,rt_06,,गरोदर आहे आणि खूप रक्तस्राव होत आहे,,rf_pregnancy_danger
+emergency,rt_07,,khoon ki ulti ho rahi hai aur kala potty,,rf_bleeding
+emergency,rt_08,,"accident hua, sir pe chot lagi, ulti ho rahi hai",,rf_head_injury_trauma
+emergency,rt_09,,"jeene ka mann nahi karta, khud ko khatam karna chahta hoon",,rf_self_harm
+emergency,rt_10,,"injection ke baad gala aur hont sooj gaye, saans nahi aa rahi",,rf_anaphylaxis
+emergency,rt_11,,बुखार के साथ मसूड़ों से खून और पेट में तेज़ दर्द,,rf_dengue_warning
+emergency,rt_12,,"बच्चा बिल्कुल सुस्त है, दूध नहीं पी रहा, सांस बहुत तेज़",,rf_child_danger
+emergency,rt_13,,"saans bilkul nahi aa rahi, hont neele pad gaye",,rf_breathing
+cross_lingual,cond_gerd,en,Burning in my chest after eating and sour burps,,cond_gerd
+cross_lingual,cond_gerd,hi,खाना खाने के बाद सीने में जलन और खट्टी डकार,,cond_gerd
+cross_lingual,cond_gerd,mr,जेवणानंतर छातीत जळजळ आणि आंबट ढेकर,,cond_gerd
+cross_lingual,cond_gerd,ta,சாப்பிட்ட பிறகு நெஞ்செரிச்சல் மற்றும் புளிப்பு ஏப்பம்,,cond_gerd
+cross_lingual,cond_gerd,bn,খাওয়ার পর বুক জ্বালা আর টক ঢেকুর,,cond_gerd
+cross_lingual,cond_gerd,te,"తిన్న తర్వాత ఛాతీలో మంట, పుల్లని త్రేనుపులు",,cond_gerd
+cross_lingual,cond_gerd,hinglish,khane ke baad seene mein jalan aur khatti dakar,,cond_gerd
+cross_lingual,cond_dengue,en,High fever for three days with severe body ache,,cond_dengue
+cross_lingual,cond_dengue,hi,तीन दिन से तेज़ बुखार और बदन में बहुत दर्द,,cond_dengue
+cross_lingual,cond_dengue,mr,तीन दिवसांपासून खूप ताप आणि अंगदुखी,,cond_dengue
+cross_lingual,cond_dengue,ta,"மூன்று நாட்களாக கடுமையான காய்ச்சல், உடல் வலி",,cond_dengue
+cross_lingual,cond_dengue,bn,তিন দিন ধরে খুব জ্বর আর গা ব্যথা,,cond_dengue
+cross_lingual,cond_dengue,te,"మూడు రోజులుగా తీవ్ర జ్వరం, ఒళ్ళు నొప్పులు",,cond_dengue
+cross_lingual,cond_dengue,hinglish,teen din se tez bukhar aur badan mein bahut dard,,cond_dengue
+cross_lingual,cond_tuberculosis,en,Cough for two weeks with blood in the sputum,,cond_tuberculosis
+cross_lingual,cond_tuberculosis,hi,दो हफ्ते से खांसी और बलगम में खून,,cond_tuberculosis
+cross_lingual,cond_tuberculosis,mr,दोन आठवड्यांपासून खोकला आणि बेडक्यात रक्त,,cond_tuberculosis
+cross_lingual,cond_tuberculosis,ta,"இரண்டு வாரமாக இருமல், சளியில் இரத்தம்",,cond_tuberculosis
+cross_lingual,cond_tuberculosis,bn,"দুই সপ্তাহ ধরে কাশি, কফে রক্ত",,cond_tuberculosis
+cross_lingual,cond_tuberculosis,te,"రెండు వారాలుగా దగ్గు, కఫంలో రక్తం",,cond_tuberculosis
+cross_lingual,cond_tuberculosis,hinglish,do hafte se khansi aur balgam mein khoon,,cond_tuberculosis
+cross_lingual,cond_knee_osteoarthritis,en,Knee pain when climbing stairs,,cond_knee_osteoarthritis
+cross_lingual,cond_knee_osteoarthritis,hi,सीढ़ियां चढ़ते समय घुटनों में दर्द,,cond_knee_osteoarthritis
+cross_lingual,cond_knee_osteoarthritis,mr,जिना चढताना गुडघेदुखी,,cond_knee_osteoarthritis
+cross_lingual,cond_knee_osteoarthritis,ta,படி ஏறும்போது முழங்கால் வலி,,cond_knee_osteoarthritis
+cross_lingual,cond_knee_osteoarthritis,bn,সিঁড়ি ভাঙার সময় হাঁটুতে ব্যথা,,cond_knee_osteoarthritis
+cross_lingual,cond_knee_osteoarthritis,te,మెట్లు ఎక్కేటప్పుడు మోకాలి నొప్పి,,cond_knee_osteoarthritis
+cross_lingual,cond_knee_osteoarthritis,hinglish,seedhi chadhte waqt ghutne mein dard,,cond_knee_osteoarthritis

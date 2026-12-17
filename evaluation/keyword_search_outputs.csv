@@ -1,0 +1,68 @@
+﻿split,id,query,gold_opd,keyword_top1,keyword_correct,ngram_top1,ngram_correct
+benchmark,hi_01,"मुझे तीन दिन से तेज़ बुखार है, बदन में बहुत दर्द है और आँखों के पीछे दर्द होता है",opd_general_medicine,opd_general_medicine,True,opd_dental,False
+benchmark,hi_02,"दो हफ्ते से ज़्यादा खांसी है, रात को पसीना आता है और वज़न घट रहा है",opd_pulmonology,opd_pulmonology,True,opd_pulmonology,True
+benchmark,hi_03,खाना खाने के बाद सीने में जलन और खट्टी डकार आती है,opd_gastroenterology,opd_gastroenterology,True,opd_urology,False
+benchmark,hi_04,"मेरे घुटनों में दर्द रहता है, सीढ़ियां चढ़ने में बहुत तकलीफ होती है",opd_orthopedics,opd_orthopedics,True,opd_dental,False
+benchmark,hi_05,"कमर के एक तरफ से तेज़ दर्द उठकर नीचे की ओर जाता है, पेशाब में खून भी आया",opd_urology,opd_urology,True,opd_urology,True
+benchmark,hi_06,"बहुत प्यास लगती है, रात में बार-बार पेशाब जाना पड़ता है और वज़न कम हो रहा है",opd_endocrinology,opd_nephrology,False,opd_endocrinology,True
+benchmark,hi_07,"दादी को धुंधला दिखता है, आँख की पुतली में सफेदी सी दिखती है",opd_ophthalmology,opd_ophthalmology,True,opd_orthopedics,False
+benchmark,hi_08,"बहुत उदास रहता हूँ, किसी काम में मन नहीं लगता, नींद नहीं आती",opd_psychiatry,opd_psychiatry,True,opd_psychiatry,True
+benchmark,hi_09,शरीर पर गोल लाल चकत्ते हैं जिनमें बहुत खुजली होती है,opd_dermatology,opd_dermatology,True,opd_dermatology,True
+benchmark,ta_01,"எனக்கு கடுமையான தலைவலி, ஒரு பக்கம் மட்டும், வெளிச்சம் பார்த்தால் வாந்தி வருகிறது",opd_neurology,opd_neurology,True,opd_ent,False
+benchmark,ta_02,"குழந்தைக்கு இரண்டு நாளாக வயிற்றுப்போக்கு, தண்ணீர் போல் போகிறது",opd_pediatrics,opd_pediatrics,True,opd_pediatrics,True
+benchmark,ta_03,"காதில் வலி, காதிலிருந்து சீழ் வருகிறது, சரியாக கேட்கவில்லை",opd_ent,opd_pediatrics,False,opd_ent,True
+benchmark,ta_04,"பல் வலி, குளிர்ந்த தண்ணீர் குடித்தால் கூச்சம், இரவில் வலி அதிகம்",opd_dental,opd_dental,True,opd_ent,False
+benchmark,ta_05,"நடக்கும்போது நெஞ்சில் அழுத்தம், ஓய்வெடுத்தால் சரியாகிவிடுகிறது",opd_cardiology,opd_cardiology,True,opd_cardiology,True
+benchmark,ta_06,"மாதவிடாய் ஒழுங்காக வரவில்லை, முகத்தில் முடி வளர்கிறது, எடை கூடுகிறது",opd_obgyn,opd_obgyn,True,opd_ent,False
+benchmark,ta_07,"இரவில் மூச்சுத்திணறல், நெஞ்சில் இழுப்பு சத்தம், தூசியில் அதிகமாகிறது",opd_pulmonology,opd_endocrinology,False,opd_pulmonology,True
+benchmark,ta_08,"எப்போதும் சோர்வாக இருக்கிறது, உடல் வெளுத்துப் போயிருக்கிறது, நடந்தால் மூச்சு வாங்குகிறது",opd_general_medicine,opd_general_medicine,True,opd_general_medicine,True
+benchmark,mr_01,"डोळे लाल झाले आहेत, डोळ्यांतून पाणी आणि चिकट घाण येते",opd_ophthalmology,(no keyword match),False,opd_ophthalmology,True
+benchmark,mr_02,"कंबर खूप दुखते, जड वजन उचलल्यानंतर सुरू झाले",opd_orthopedics,opd_oncology,False,opd_ophthalmology,False
+benchmark,mr_03,"अंगावर खूप खाज येते, रात्री जास्त, घरातील सगळ्यांना होते",opd_dermatology,opd_nephrology,False,opd_obgyn,False
+benchmark,mr_04,"डोळे आणि लघवी पिवळी झाली आहे, भूक लागत नाही, मळमळ होते",opd_gastroenterology,opd_urology,False,opd_nephrology,False
+benchmark,mr_05,"सकाळी चेहरा सुजलेला असतो, पाय सुजले आहेत, लघवी फेसाळ होते",opd_nephrology,opd_dermatology,False,opd_nephrology,True
+benchmark,mr_06,"सतत थकवा, थंडी जास्त वाजते, वजन वाढले, केस गळतात",opd_endocrinology,opd_general_medicine,False,opd_endocrinology,True
+benchmark,mr_07,"दहा दिवसांपासून ताप आहे, रोज वाढतो, पोटात दुखते, भूक नाही",opd_general_medicine,opd_psychiatry,False,opd_obgyn,False
+benchmark,mr_08,"खांदा आखडला आहे, हात डोक्यावर करता येत नाही",opd_physiotherapy,opd_nephrology,False,opd_dental,False
+benchmark,bn_01,"আমার রক্তচাপ বেশি, মাথা ভার লাগে, ঘাড়ে ব্যথা",opd_cardiology,opd_cardiology,True,opd_neurology,False
+benchmark,bn_02,"সারাক্ষণ দুশ্চিন্তা হয়, বুক ধড়ফড় করে, হাত কাঁপে",opd_psychiatry,opd_cardiology,False,opd_general_medicine,False
+benchmark,bn_03,"বাবার প্রস্রাব খুব ধীরে হয়, রাতে বারবার উঠতে হয়",opd_urology,opd_urology,True,opd_urology,True
+benchmark,bn_04,"মুখে একটা ঘা তিন সপ্তাহেও সারছে না, আমি গুটখা খাই",opd_oncology,opd_pulmonology,False,opd_neurology,False
+benchmark,bn_05,"স্তনে একটা শক্ত চাকা অনুভব করছি, ব্যথা নেই",opd_oncology,opd_oncology,True,opd_psychiatry,False
+benchmark,bn_06,"গলা ব্যথা, ঢোক গিলতে কষ্ট, জ্বর, টনসিল ফুলে গেছে",opd_ent,opd_ent,True,opd_ent,True
+benchmark,bn_07,"দাঁত মাজার সময় মাড়ি থেকে রক্ত পড়ে, মুখে দুর্গন্ধ",opd_dental,opd_dental,True,opd_dental,True
+benchmark,bn_08,"সাদা স্রাব হচ্ছে, দুর্গন্ধ আর চুলকানি আছে",opd_obgyn,opd_dental,False,opd_dermatology,False
+benchmark,te_01,"గతంలో ఫిట్స్ వచ్చాయి, మందులు ఆపేశాను, మళ్ళీ మూర్ఛ వస్తుందేమో భయం",opd_neurology,opd_psychiatry,False,opd_urology,False
+benchmark,te_02,"బాబుకి జలుబు, దగ్గు, కొంచెం జ్వరం ఉంది",opd_pediatrics,opd_pediatrics,True,opd_pediatrics,True
+benchmark,te_03,"మధుమేహం ఉంది, కాళ్ల వాపు, మూత్రం తగ్గింది, క్రియాటినిన్ ఎక్కువ అన్నారు",opd_nephrology,opd_endocrinology,False,opd_nephrology,True
+benchmark,te_04,"తిన్న తర్వాత కడుపులో మంట, పుల్లని త్రేనుపులు వస్తున్నాయి",opd_gastroenterology,opd_gastroenterology,True,opd_neurology,False
+benchmark,te_05,"రెండు వారాలుగా దగ్గు, కఫంలో రక్తం, సాయంత్రం జ్వరం",opd_pulmonology,opd_pulmonology,True,opd_pulmonology,True
+benchmark,te_06,"తీవ్ర జ్వరం, ఒళ్ళు నొప్పులు, కళ్ల వెనుక నొప్పి, దద్దుర్లు",opd_general_medicine,opd_general_medicine,True,opd_dental,False
+benchmark,te_07,"మోకాలి నొప్పి, మెట్లు ఎక్కలేకపోతున్నాను, వయసు 60",opd_orthopedics,opd_orthopedics,True,opd_orthopedics,True
+benchmark,te_08,"ఎప్పుడూ దిగులుగా ఉంటుంది, ఏ పనీ చేయాలనిపించదు, నిద్ర పట్టదు",opd_psychiatry,opd_dental,False,opd_dental,False
+benchmark,hg_01,"mujhe 3 din se tez bukhar hai aur badan mein bahut dard hai, platelets kam aaye",opd_general_medicine,opd_general_medicine,True,opd_general_medicine,True
+benchmark,hg_02,khana khane ke baad pet mein jalan aur khatte dakar aate hain,opd_gastroenterology,opd_gastroenterology,True,opd_gastroenterology,True
+benchmark,hg_03,"sugar badha hua hai, bahut pyaas lagti hai aur baar baar peshab",opd_endocrinology,opd_urology,False,opd_urology,False
+benchmark,hg_04,"daant mein keeda laga hai, raat ko bahut dard hota hai",opd_dental,opd_dental,True,opd_dental,True
+benchmark,hg_05,"aankh laal hai aur chipchipa paani aa raha hai, subah aankh chipak jaati hai",opd_ophthalmology,opd_ophthalmology,True,opd_ophthalmology,True
+benchmark,hg_06,"kamar ke side mein bahut tez dard jo neeche jaata hai, peshab mein jalan",opd_urology,opd_urology,True,opd_urology,True
+benchmark,hg_07,"baby ko 2 din se loose motion ho rahe hain, 1 saal ka hai",opd_pediatrics,opd_pediatrics,True,opd_pediatrics,True
+benchmark,hg_08,"BP high rehta hai, sir bhaari lagta hai, gardan mein dard",opd_cardiology,opd_cardiology,True,opd_cardiology,True
+benchmark,hg_09,"kaan mein dard aur kam sunai de raha hai, kaan beh raha hai",opd_ent,opd_ent,True,opd_ent,True
+messy_heldout,mx_01,"sir dard bahut jyada hai ek taraf, roshni se problem hoti h",opd_neurology,opd_neurology,True,opd_neurology,True
+messy_heldout,mx_02,"sugr bdh gya h, pyas bht lgti h",opd_endocrinology,opd_endocrinology,True,opd_endocrinology,True
+messy_heldout,mx_03,आंख में कचरा जैसा लगता है aur laal ho gayi hai,opd_ophthalmology,opd_oncology,False,opd_pulmonology,False
+messy_heldout,mx_04,"ghutno me dard, sidhi chadne me taklif",opd_orthopedics,opd_orthopedics,True,opd_orthopedics,True
+messy_heldout,mx_05,"khasi 3 hafte se, balgam me khoon aya",opd_pulmonology,opd_pulmonology,True,opd_pulmonology,True
+messy_heldout,mx_06,बच्चे को loose motion और ulti,opd_pediatrics,opd_pediatrics,True,opd_pediatrics,True
+messy_heldout,mx_07,"periods time pe nahi aate, chehre pe baal",opd_obgyn,opd_dermatology,False,opd_obgyn,True
+messy_heldout,mx_08,"daat me thanda lagta h, keeda",opd_dental,opd_dental,True,opd_dental,True
+messy_heldout,mx_09,"peshab me jalan, kamar ke side me dard, pathri?",opd_urology,opd_urology,True,opd_urology,True
+messy_heldout,mx_10,"kaan se peep aa raha, sunai kam",opd_ent,opd_ent,True,opd_ent,True
+messy_heldout,mx_14,2 din se loose motion ho rahe hain,opd_gastroenterology,opd_oncology,False,opd_gastroenterology,True
+messy_heldout,mx_15,"subah se pet kharab hai, baar baar toilet jaana pad raha",opd_gastroenterology,opd_urology,False,opd_urology,False
+messy_heldout,mx_16,kal se julab lagle aahet ani ulti hote,opd_gastroenterology,opd_dental,False,opd_gastroenterology,True
+messy_heldout,mx_17,"peshab karte waqt jalan hoti hai, baar baar jana padta hai",opd_urology,opd_urology,True,opd_urology,True
+messy_heldout,mx_18,sardi zukam aur halka bukhar 2 din se,opd_general_medicine,opd_general_medicine,True,opd_general_medicine,True
+messy_heldout,mx_19,"gardan akad gayi hai, haath me jhunjhuni",opd_physiotherapy,opd_physiotherapy,True,opd_physiotherapy,True
+messy_heldout,mx_20,dast aur ulti dono ho rahe hain kal raat se,opd_gastroenterology,opd_pediatrics,False,opd_gastroenterology,True
