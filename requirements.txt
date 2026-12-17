@@ -1,0 +1,9 @@
+streamlit>=1.42.0
+numpy>=1.26.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+pandas>=2.1.0
+plotly>=5.18.0
+# UI-only component (no AI): the top navigation bar.
+# The app still runs without them (falls back to Streamlit's own widgets).
+streamlit-option-menu>=0.4.0

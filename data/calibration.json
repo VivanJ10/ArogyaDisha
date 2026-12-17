@@ -1,0 +1,14 @@
+{
+ "abstain": 0.67,
+ "margin": 0.015,
+ "red_flag": 0.81,
+ "red_flag_rule": "lowest threshold with <= 1 of 50 routine benchmark queries flagged (bounded to [0.60, 0.95])",
+ "rule": "5th percentile over correctly routed benchmark queries",
+ "n_correct": 46,
+ "top_score_range": [
+  0.6335,
+  0.8176
+ ],
+ "margin_median": 0.0894,
+ "generated_at": "2026-12-17T12:36:56.410669+05:30"
+}
