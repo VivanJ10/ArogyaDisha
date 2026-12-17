@@ -1,0 +1,2304 @@
+{
+ "generated_at": "2026-12-17T12:36:56.524022+05:30",
+ "space": "param2",
+ "model": "param2-embedding",
+ "query_vector_sources": [
+  "cache"
+ ],
+ "native_dim": 2048,
+ "n_queries": 50,
+ "languages": {
+  "hi": "Hindi",
+  "ta": "Tamil",
+  "mr": "Marathi",
+  "bn": "Bengali",
+  "te": "Telugu",
+  "hinglish": "Hinglish"
+ },
+ "thresholds": {
+  "red_flag": 0.81,
+  "caution": 0.76,
+  "abstain": 0.67,
+  "margin": 0.015
+ },
+ "threshold_calibration": {
+  "abstain": 0.67,
+  "margin": 0.015,
+  "red_flag": 0.81,
+  "red_flag_rule": "lowest threshold with <= 1 of 50 routine benchmark queries flagged (bounded to [0.60, 0.95])",
+  "rule": "5th percentile over correctly routed benchmark queries",
+  "n_correct": 46,
+  "top_score_range": [
+   0.6335,
+   0.8176
+  ],
+  "margin_median": 0.0894,
+  "generated_at": "2026-12-17T12:36:56.410669+05:30"
+ },
+ "overall": {
+  "dim": 2048,
+  "opd": {
+   "top1": 0.92,
+   "recall3": 0.98,
+   "mrr": 0.9516666666666667
+  },
+  "condition": {
+   "top1": 0.92,
+   "recall3": 0.98,
+   "mrr": 0.9533333333333333
+  },
+  "abstention_rate": 0.06,
+  "uncertain_rate": 0.04,
+  "routed_accuracy": 0.84,
+  "opd_top1_semantic_only": 0.9,
+  "red_flag_false_alarm_rate": 0.02
+ },
+ "by_language": {
+  "hi": {
+   "n": 9,
+   "opd": {
+    "top1": 1.0,
+    "recall3": 1.0,
+    "mrr": 1.0
+   },
+   "condition": {
+    "top1": 1.0,
+    "recall3": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "ta": {
+   "n": 8,
+   "opd": {
+    "top1": 0.875,
+    "recall3": 0.875,
+    "mrr": 0.90625
+   },
+   "condition": {
+    "top1": 0.875,
+    "recall3": 0.875,
+    "mrr": 0.8958333333333334
+   }
+  },
+  "mr": {
+   "n": 8,
+   "opd": {
+    "top1": 0.75,
+    "recall3": 1.0,
+    "mrr": 0.8541666666666666
+   },
+   "condition": {
+    "top1": 0.875,
+    "recall3": 1.0,
+    "mrr": 0.9375
+   }
+  },
+  "bn": {
+   "n": 8,
+   "opd": {
+    "top1": 1.0,
+    "recall3": 1.0,
+    "mrr": 1.0
+   },
+   "condition": {
+    "top1": 1.0,
+    "recall3": 1.0,
+    "mrr": 1.0
+   }
+  },
+  "te": {
+   "n": 8,
+   "opd": {
+    "top1": 0.875,
+    "recall3": 1.0,
+    "mrr": 0.9375
+   },
+   "condition": {
+    "top1": 0.875,
+    "recall3": 1.0,
+    "mrr": 0.9375
+   }
+  },
+  "hinglish": {
+   "n": 9,
+   "opd": {
+    "top1": 1.0,
+    "recall3": 1.0,
+    "mrr": 1.0
+   },
+   "condition": {
+    "top1": 0.8888888888888888,
+    "recall3": 1.0,
+    "mrr": 0.9444444444444444
+   }
+  }
+ },
+ "matryoshka": [
+  {
+   "dim": 2048,
+   "bytes_per_vector": 8192,
+   "index_kb": 2384.0,
+   "compression_vs_native": 1.0,
+   "opd_top1": 0.92,
+   "opd_mrr": 0.9516666666666667,
+   "condition_top1": 0.92,
+   "condition_mrr": 0.9533333333333333
+  },
+  {
+   "dim": 1024,
+   "bytes_per_vector": 4096,
+   "index_kb": 1192.0,
+   "compression_vs_native": 2.0,
+   "opd_top1": 0.92,
+   "opd_mrr": 0.9533333333333335,
+   "condition_top1": 0.94,
+   "condition_mrr": 0.9633333333333333
+  },
+  {
+   "dim": 512,
+   "bytes_per_vector": 2048,
+   "index_kb": 596.0,
+   "compression_vs_native": 4.0,
+   "opd_top1": 0.92,
+   "opd_mrr": 0.9566666666666667,
+   "condition_top1": 0.92,
+   "condition_mrr": 0.9540000000000001
+  },
+  {
+   "dim": 256,
+   "bytes_per_vector": 1024,
+   "index_kb": 298.0,
+   "compression_vs_native": 8.0,
+   "opd_top1": 0.86,
+   "opd_mrr": 0.9233333333333335,
+   "condition_top1": 0.94,
+   "condition_mrr": 0.9606666666666667
+  }
+ ],
+ "per_query": [
+  {
+   "id": "hi_01",
+   "lang": "hi",
+   "query": "मुझे तीन दिन से तेज़ बुखार है, बदन में बहुत दर्द है और आँखों के पीछे दर्द होता है",
+   "gold_opd": "opd_general_medicine",
+   "pred_opd": "opd_general_medicine",
+   "opd_rank": 1,
+   "gold_condition": "cond_dengue",
+   "pred_condition": "cond_dengue",
+   "condition_rank": 1,
+   "top_score": 0.718,
+   "abstained": false,
+   "margin": 0.0417,
+   "uncertain": false,
+   "routed_opd": "opd_general_medicine",
+   "keyword_opds": []
+  },
+  {
+   "id": "hi_02",
+   "lang": "hi",
+   "query": "दो हफ्ते से ज़्यादा खांसी है, रात को पसीना आता है और वज़न घट रहा है",
+   "gold_opd": "opd_pulmonology",
+   "pred_opd": "opd_pulmonology",
+   "opd_rank": 1,
+   "gold_condition": "cond_tuberculosis",
+   "pred_condition": "cond_tuberculosis",
+   "condition_rank": 1,
+   "top_score": 0.771,
+   "abstained": false,
+   "margin": 0.119,
+   "uncertain": false,
+   "routed_opd": "opd_pulmonology",
+   "keyword_opds": []
+  },
+  {
+   "id": "hi_03",
+   "lang": "hi",
+   "query": "खाना खाने के बाद सीने में जलन और खट्टी डकार आती है",
+   "gold_opd": "opd_gastroenterology",
+   "pred_opd": "opd_gastroenterology",
+   "opd_rank": 1,
+   "gold_condition": "cond_gerd",
+   "pred_condition": "cond_gerd",
+   "condition_rank": 1,
+   "top_score": 0.7597,
+   "abstained": false,
+   "margin": 0.1107,
+   "uncertain": false,
+   "routed_opd": "opd_gastroenterology",
+   "keyword_opds": []
+  },
+  {
+   "id": "hi_04",
+   "lang": "hi",
+   "query": "मेरे घुटनों में दर्द रहता है, सीढ़ियां चढ़ने में बहुत तकलीफ होती है",
+   "gold_opd": "opd_orthopedics",
+   "pred_opd": "opd_orthopedics",
+   "opd_rank": 1,
+   "gold_condition": "cond_knee_osteoarthritis",
+   "pred_condition": "cond_knee_osteoarthritis",
+   "condition_rank": 1,
+   "top_score": 0.7553,
+   "abstained": false,
+   "margin": 0.0814,
+   "uncertain": false,
+   "routed_opd": "opd_orthopedics",
+   "keyword_opds": []
+  },
+  {
+   "id": "hi_05",
+   "lang": "hi",
+   "query": "कमर के एक तरफ से तेज़ दर्द उठकर नीचे की ओर जाता है, पेशाब में खून भी आया",
+   "gold_opd": "opd_urology",
+   "pred_opd": "opd_urology",
+   "opd_rank": 1,
+   "gold_condition": "cond_kidney_stone",
+   "pred_condition": "cond_kidney_stone",
+   "condition_rank": 1,
+   "top_score": 0.7455,
+   "abstained": false,
+   "margin": 0.0786,
+   "uncertain": false,
+   "routed_opd": "opd_urology",
+   "keyword_opds": []
+  },
+  {
+   "id": "hi_06",
+   "lang": "hi",
+   "query": "बहुत प्यास लगती है, रात में बार-बार पेशाब जाना पड़ता है और वज़न कम हो रहा है",
+   "gold_opd": "opd_endocrinology",
+   "pred_opd": "opd_endocrinology",
+   "opd_rank": 1,
+   "gold_condition": "cond_type2_diabetes",
+   "pred_condition": "cond_type2_diabetes",
+   "condition_rank": 1,
+   "top_score": 0.7263,
+   "abstained": false,
+   "margin": 0.0234,
+   "uncertain": false,
+   "routed_opd": "opd_endocrinology",
+   "keyword_opds": []
+  },
+  {
+   "id": "hi_07",
+   "lang": "hi",
+   "query": "दादी को धुंधला दिखता है, आँख की पुतली में सफेदी सी दिखती है",
+   "gold_opd": "opd_ophthalmology",
+   "pred_opd": "opd_ophthalmology",
+   "opd_rank": 1,
+   "gold_condition": "cond_cataract",
+   "pred_condition": "cond_cataract",
+   "condition_rank": 1,
+   "top_score": 0.7251,
+   "abstained": false,
+   "margin": 0.1425,
+   "uncertain": false,
+   "routed_opd": "opd_ophthalmology",
+   "keyword_opds": []
+  },
+  {
+   "id": "hi_08",
+   "lang": "hi",
+   "query": "बहुत उदास रहता हूँ, किसी काम में मन नहीं लगता, नींद नहीं आती",
+   "gold_opd": "opd_psychiatry",
+   "pred_opd": "opd_psychiatry",
+   "opd_rank": 1,
+   "gold_condition": "cond_depression",
+   "pred_condition": "cond_depression",
+   "condition_rank": 1,
+   "top_score": 0.7851,
+   "abstained": false,
+   "margin": 0.186,
+   "uncertain": false,
+   "routed_opd": "opd_psychiatry",
+   "keyword_opds": []
+  },
+  {
+   "id": "hi_09",
+   "lang": "hi",
+   "query": "शरीर पर गोल लाल चकत्ते हैं जिनमें बहुत खुजली होती है",
+   "gold_opd": "opd_dermatology",
+   "pred_opd": "opd_dermatology",
+   "opd_rank": 1,
+   "gold_condition": "cond_ringworm",
+   "pred_condition": "cond_ringworm",
+   "condition_rank": 1,
+   "top_score": 0.752,
+   "abstained": false,
+   "margin": 0.1518,
+   "uncertain": false,
+   "routed_opd": "opd_dermatology",
+   "keyword_opds": []
+  },
+  {
+   "id": "ta_01",
+   "lang": "ta",
+   "query": "எனக்கு கடுமையான தலைவலி, ஒரு பக்கம் மட்டும், வெளிச்சம் பார்த்தால் வாந்தி வருகிறது",
+   "gold_opd": "opd_neurology",
+   "pred_opd": "opd_neurology",
+   "opd_rank": 1,
+   "gold_condition": "cond_migraine",
+   "pred_condition": "cond_migraine",
+   "condition_rank": 1,
+   "top_score": 0.7656,
+   "abstained": false,
+   "margin": 0.1154,
+   "uncertain": false,
+   "routed_opd": "opd_neurology",
+   "keyword_opds": []
+  },
+  {
+   "id": "ta_02",
+   "lang": "ta",
+   "query": "குழந்தைக்கு இரண்டு நாளாக வயிற்றுப்போக்கு, தண்ணீர் போல் போகிறது",
+   "gold_opd": "opd_pediatrics",
+   "pred_opd": "opd_pediatrics",
+   "opd_rank": 1,
+   "gold_condition": "cond_child_diarrhoea",
+   "pred_condition": "cond_child_diarrhoea",
+   "condition_rank": 1,
+   "top_score": 0.7283,
+   "abstained": false,
+   "margin": 0.0223,
+   "uncertain": false,
+   "routed_opd": "opd_pediatrics",
+   "keyword_opds": []
+  },
+  {
+   "id": "ta_03",
+   "lang": "ta",
+   "query": "காதில் வலி, காதிலிருந்து சீழ் வருகிறது, சரியாக கேட்கவில்லை",
+   "gold_opd": "opd_ent",
+   "pred_opd": "opd_ent",
+   "opd_rank": 1,
+   "gold_condition": "cond_ear_infection",
+   "pred_condition": "cond_ear_infection",
+   "condition_rank": 1,
+   "top_score": 0.7538,
+   "abstained": false,
+   "margin": 0.1224,
+   "uncertain": false,
+   "routed_opd": "opd_ent",
+   "keyword_opds": []
+  },
+  {
+   "id": "ta_04",
+   "lang": "ta",
+   "query": "பல் வலி, குளிர்ந்த தண்ணீர் குடித்தால் கூச்சம், இரவில் வலி அதிகம்",
+   "gold_opd": "opd_dental",
+   "pred_opd": "opd_dental",
+   "opd_rank": 1,
+   "gold_condition": "cond_dental_caries",
+   "pred_condition": "cond_dental_caries",
+   "condition_rank": 1,
+   "top_score": 0.669,
+   "abstained": true,
+   "margin": 0.0621,
+   "uncertain": false,
+   "routed_opd": "opd_general_medicine",
+   "keyword_opds": []
+  },
+  {
+   "id": "ta_05",
+   "lang": "ta",
+   "query": "நடக்கும்போது நெஞ்சில் அழுத்தம், ஓய்வெடுத்தால் சரியாகிவிடுகிறது",
+   "gold_opd": "opd_cardiology",
+   "pred_opd": "opd_cardiology",
+   "opd_rank": 1,
+   "gold_condition": "cond_angina",
+   "pred_condition": "cond_angina",
+   "condition_rank": 1,
+   "top_score": 0.6972,
+   "abstained": false,
+   "margin": 0.1018,
+   "uncertain": false,
+   "routed_opd": "opd_cardiology",
+   "keyword_opds": []
+  },
+  {
+   "id": "ta_06",
+   "lang": "ta",
+   "query": "மாதவிடாய் ஒழுங்காக வரவில்லை, முகத்தில் முடி வளர்கிறது, எடை கூடுகிறது",
+   "gold_opd": "opd_obgyn",
+   "pred_opd": "opd_obgyn",
+   "opd_rank": 1,
+   "gold_condition": "cond_pcos",
+   "pred_condition": "cond_pcos",
+   "condition_rank": 1,
+   "top_score": 0.7188,
+   "abstained": false,
+   "margin": 0.1004,
+   "uncertain": false,
+   "routed_opd": "opd_obgyn",
+   "keyword_opds": []
+  },
+  {
+   "id": "ta_07",
+   "lang": "ta",
+   "query": "இரவில் மூச்சுத்திணறல், நெஞ்சில் இழுப்பு சத்தம், தூசியில் அதிகமாகிறது",
+   "gold_opd": "opd_pulmonology",
+   "pred_opd": "opd_pulmonology",
+   "opd_rank": 1,
+   "gold_condition": "cond_asthma",
+   "pred_condition": "cond_asthma",
+   "condition_rank": 1,
+   "top_score": 0.7557,
+   "abstained": false,
+   "margin": 0.0957,
+   "uncertain": false,
+   "routed_opd": "opd_pulmonology",
+   "keyword_opds": []
+  },
+  {
+   "id": "ta_08",
+   "lang": "ta",
+   "query": "எப்போதும் சோர்வாக இருக்கிறது, உடல் வெளுத்துப் போயிருக்கிறது, நடந்தால் மூச்சு வாங்குகிறது",
+   "gold_opd": "opd_general_medicine",
+   "pred_opd": "opd_pulmonology",
+   "opd_rank": 4,
+   "gold_condition": "cond_anaemia",
+   "pred_condition": "cond_depression",
+   "condition_rank": 6,
+   "top_score": 0.6981,
+   "abstained": false,
+   "margin": 0.0254,
+   "uncertain": false,
+   "routed_opd": "opd_pulmonology",
+   "keyword_opds": []
+  },
+  {
+   "id": "mr_01",
+   "lang": "mr",
+   "query": "डोळे लाल झाले आहेत, डोळ्यांतून पाणी आणि चिकट घाण येते",
+   "gold_opd": "opd_ophthalmology",
+   "pred_opd": "opd_ophthalmology",
+   "opd_rank": 1,
+   "gold_condition": "cond_conjunctivitis",
+   "pred_condition": "cond_conjunctivitis",
+   "condition_rank": 1,
+   "top_score": 0.7974,
+   "abstained": false,
+   "margin": 0.1647,
+   "uncertain": false,
+   "routed_opd": "opd_ophthalmology",
+   "keyword_opds": []
+  },
+  {
+   "id": "mr_02",
+   "lang": "mr",
+   "query": "कंबर खूप दुखते, जड वजन उचलल्यानंतर सुरू झाले",
+   "gold_opd": "opd_orthopedics",
+   "pred_opd": "opd_orthopedics",
+   "opd_rank": 1,
+   "gold_condition": "cond_low_back_pain",
+   "pred_condition": "cond_low_back_pain",
+   "condition_rank": 1,
+   "top_score": 0.7891,
+   "abstained": false,
+   "margin": 0.0628,
+   "uncertain": false,
+   "routed_opd": "opd_orthopedics",
+   "keyword_opds": []
+  },
+  {
+   "id": "mr_03",
+   "lang": "mr",
+   "query": "अंगावर खूप खाज येते, रात्री जास्त, घरातील सगळ्यांना होते",
+   "gold_opd": "opd_dermatology",
+   "pred_opd": "opd_dermatology",
+   "opd_rank": 1,
+   "gold_condition": "cond_scabies",
+   "pred_condition": "cond_scabies",
+   "condition_rank": 1,
+   "top_score": 0.7116,
+   "abstained": false,
+   "margin": 0.0634,
+   "uncertain": false,
+   "routed_opd": "opd_dermatology",
+   "keyword_opds": []
+  },
+  {
+   "id": "mr_04",
+   "lang": "mr",
+   "query": "डोळे आणि लघवी पिवळी झाली आहे, भूक लागत नाही, मळमळ होते",
+   "gold_opd": "opd_gastroenterology",
+   "pred_opd": "opd_gastroenterology",
+   "opd_rank": 1,
+   "gold_condition": "cond_jaundice_hepatitis",
+   "pred_condition": "cond_jaundice_hepatitis",
+   "condition_rank": 1,
+   "top_score": 0.7207,
+   "abstained": false,
+   "margin": 0.0292,
+   "uncertain": false,
+   "routed_opd": "opd_gastroenterology",
+   "keyword_opds": []
+  },
+  {
+   "id": "mr_05",
+   "lang": "mr",
+   "query": "सकाळी चेहरा सुजलेला असतो, पाय सुजले आहेत, लघवी फेसाळ होते",
+   "gold_opd": "opd_nephrology",
+   "pred_opd": "opd_dermatology",
+   "opd_rank": 2,
+   "gold_condition": "cond_nephrotic",
+   "pred_condition": "cond_scabies",
+   "condition_rank": 2,
+   "top_score": 0.6975,
+   "abstained": false,
+   "margin": 0.0091,
+   "uncertain": true,
+   "routed_opd": "opd_general_medicine",
+   "keyword_opds": []
+  },
+  {
+   "id": "mr_06",
+   "lang": "mr",
+   "query": "सतत थकवा, थंडी जास्त वाजते, वजन वाढले, केस गळतात",
+   "gold_opd": "opd_endocrinology",
+   "pred_opd": "opd_pulmonology",
+   "opd_rank": 3,
+   "gold_condition": "cond_hypothyroidism",
+   "pred_condition": "cond_hypothyroidism",
+   "condition_rank": 1,
+   "top_score": 0.7296,
+   "abstained": false,
+   "margin": 0.0204,
+   "uncertain": false,
+   "routed_opd": "opd_pulmonology",
+   "keyword_opds": []
+  },
+  {
+   "id": "mr_07",
+   "lang": "mr",
+   "query": "दहा दिवसांपासून ताप आहे, रोज वाढतो, पोटात दुखते, भूक नाही",
+   "gold_opd": "opd_general_medicine",
+   "pred_opd": "opd_general_medicine",
+   "opd_rank": 1,
+   "gold_condition": "cond_typhoid",
+   "pred_condition": "cond_typhoid",
+   "condition_rank": 1,
+   "top_score": 0.7108,
+   "abstained": false,
+   "margin": 0.0395,
+   "uncertain": false,
+   "routed_opd": "opd_general_medicine",
+   "keyword_opds": []
+  },
+  {
+   "id": "mr_08",
+   "lang": "mr",
+   "query": "खांदा आखडला आहे, हात डोक्यावर करता येत नाही",
+   "gold_opd": "opd_physiotherapy",
+   "pred_opd": "opd_physiotherapy",
+   "opd_rank": 1,
+   "gold_condition": "cond_frozen_shoulder",
+   "pred_condition": "cond_frozen_shoulder",
+   "condition_rank": 1,
+   "top_score": 0.7205,
+   "abstained": false,
+   "margin": 0.0777,
+   "uncertain": false,
+   "routed_opd": "opd_physiotherapy",
+   "keyword_opds": []
+  },
+  {
+   "id": "bn_01",
+   "lang": "bn",
+   "query": "আমার রক্তচাপ বেশি, মাথা ভার লাগে, ঘাড়ে ব্যথা",
+   "gold_opd": "opd_cardiology",
+   "pred_opd": "opd_cardiology",
+   "opd_rank": 1,
+   "gold_condition": "cond_hypertension",
+   "pred_condition": "cond_hypertension",
+   "condition_rank": 1,
+   "top_score": 0.8172,
+   "abstained": false,
+   "margin": 0.0851,
+   "uncertain": false,
+   "routed_opd": "opd_cardiology",
+   "keyword_opds": []
+  },
+  {
+   "id": "bn_02",
+   "lang": "bn",
+   "query": "সারাক্ষণ দুশ্চিন্তা হয়, বুক ধড়ফড় করে, হাত কাঁপে",
+   "gold_opd": "opd_psychiatry",
+   "pred_opd": "opd_psychiatry",
+   "opd_rank": 1,
+   "gold_condition": "cond_anxiety",
+   "pred_condition": "cond_anxiety",
+   "condition_rank": 1,
+   "top_score": 0.7934,
+   "abstained": false,
+   "margin": 0.0311,
+   "uncertain": false,
+   "routed_opd": "opd_psychiatry",
+   "keyword_opds": []
+  },
+  {
+   "id": "bn_03",
+   "lang": "bn",
+   "query": "বাবার প্রস্রাব খুব ধীরে হয়, রাতে বারবার উঠতে হয়",
+   "gold_opd": "opd_urology",
+   "pred_opd": "opd_urology",
+   "opd_rank": 1,
+   "gold_condition": "cond_bph",
+   "pred_condition": "cond_bph",
+   "condition_rank": 1,
+   "top_score": 0.746,
+   "abstained": false,
+   "margin": 0.109,
+   "uncertain": false,
+   "routed_opd": "opd_urology",
+   "keyword_opds": []
+  },
+  {
+   "id": "bn_04",
+   "lang": "bn",
+   "query": "মুখে একটা ঘা তিন সপ্তাহেও সারছে না, আমি গুটখা খাই",
+   "gold_opd": "opd_oncology",
+   "pred_opd": "opd_oncology",
+   "opd_rank": 1,
+   "gold_condition": "cond_oral_cancer_warning",
+   "pred_condition": "cond_oral_cancer_warning",
+   "condition_rank": 1,
+   "top_score": 0.663,
+   "abstained": true,
+   "margin": 0.0132,
+   "uncertain": false,
+   "routed_opd": "opd_general_medicine",
+   "keyword_opds": []
+  },
+  {
+   "id": "bn_05",
+   "lang": "bn",
+   "query": "স্তনে একটা শক্ত চাকা অনুভব করছি, ব্যথা নেই",
+   "gold_opd": "opd_oncology",
+   "pred_opd": "opd_oncology",
+   "opd_rank": 1,
+   "gold_condition": "cond_breast_lump",
+   "pred_condition": "cond_breast_lump",
+   "condition_rank": 1,
+   "top_score": 0.6335,
+   "abstained": true,
+   "margin": 0.0398,
+   "uncertain": false,
+   "routed_opd": "opd_general_medicine",
+   "keyword_opds": []
+  },
+  {
+   "id": "bn_06",
+   "lang": "bn",
+   "query": "গলা ব্যথা, ঢোক গিলতে কষ্ট, জ্বর, টনসিল ফুলে গেছে",
+   "gold_opd": "opd_ent",
+   "pred_opd": "opd_ent",
+   "opd_rank": 1,
+   "gold_condition": "cond_tonsillitis",
+   "pred_condition": "cond_tonsillitis",
+   "condition_rank": 1,
+   "top_score": 0.8176,
+   "abstained": false,
+   "margin": 0.0952,
+   "uncertain": false,
+   "routed_opd": "opd_ent",
+   "keyword_opds": []
+  },
+  {
+   "id": "bn_07",
+   "lang": "bn",
+   "query": "দাঁত মাজার সময় মাড়ি থেকে রক্ত পড়ে, মুখে দুর্গন্ধ",
+   "gold_opd": "opd_dental",
+   "pred_opd": "opd_dental",
+   "opd_rank": 1,
+   "gold_condition": "cond_gum_disease",
+   "pred_condition": "cond_gum_disease",
+   "condition_rank": 1,
+   "top_score": 0.774,
+   "abstained": false,
+   "margin": 0.1865,
+   "uncertain": false,
+   "routed_opd": "opd_dental",
+   "keyword_opds": []
+  },
+  {
+   "id": "bn_08",
+   "lang": "bn",
+   "query": "সাদা স্রাব হচ্ছে, দুর্গন্ধ আর চুলকানি আছে",
+   "gold_opd": "opd_obgyn",
+   "pred_opd": "opd_obgyn",
+   "opd_rank": 1,
+   "gold_condition": "cond_white_discharge",
+   "pred_condition": "cond_white_discharge",
+   "condition_rank": 1,
+   "top_score": 0.7141,
+   "abstained": false,
+   "margin": 0.0081,
+   "uncertain": true,
+   "routed_opd": "opd_general_medicine",
+   "keyword_opds": []
+  },
+  {
+   "id": "te_01",
+   "lang": "te",
+   "query": "గతంలో ఫిట్స్ వచ్చాయి, మందులు ఆపేశాను, మళ్ళీ మూర్ఛ వస్తుందేమో భయం",
+   "gold_opd": "opd_neurology",
+   "pred_opd": "opd_neurology",
+   "opd_rank": 1,
+   "gold_condition": "cond_epilepsy",
+   "pred_condition": "cond_epilepsy",
+   "condition_rank": 1,
+   "top_score": 0.6935,
+   "abstained": false,
+   "margin": 0.0873,
+   "uncertain": false,
+   "routed_opd": "opd_neurology",
+   "keyword_opds": []
+  },
+  {
+   "id": "te_02",
+   "lang": "te",
+   "query": "బాబుకి జలుబు, దగ్గు, కొంచెం జ్వరం ఉంది",
+   "gold_opd": "opd_pediatrics",
+   "pred_opd": "opd_general_medicine",
+   "opd_rank": 2,
+   "gold_condition": "cond_child_ari",
+   "pred_condition": "cond_viral_fever",
+   "condition_rank": 2,
+   "top_score": 0.7238,
+   "abstained": false,
+   "margin": 0.0308,
+   "uncertain": false,
+   "routed_opd": "opd_general_medicine",
+   "keyword_opds": []
+  },
+  {
+   "id": "te_03",
+   "lang": "te",
+   "query": "మధుమేహం ఉంది, కాళ్ల వాపు, మూత్రం తగ్గింది, క్రియాటినిన్ ఎక్కువ అన్నారు",
+   "gold_opd": "opd_nephrology",
+   "pred_opd": "opd_nephrology",
+   "opd_rank": 1,
+   "gold_condition": "cond_ckd",
+   "pred_condition": "cond_ckd",
+   "condition_rank": 1,
+   "top_score": 0.7497,
+   "abstained": false,
+   "margin": 0.0208,
+   "uncertain": false,
+   "routed_opd": "opd_nephrology",
+   "keyword_opds": []
+  },
+  {
+   "id": "te_04",
+   "lang": "te",
+   "query": "తిన్న తర్వాత కడుపులో మంట, పుల్లని త్రేనుపులు వస్తున్నాయి",
+   "gold_opd": "opd_gastroenterology",
+   "pred_opd": "opd_gastroenterology",
+   "opd_rank": 1,
+   "gold_condition": "cond_gerd",
+   "pred_condition": "cond_gerd",
+   "condition_rank": 1,
+   "top_score": 0.7283,
+   "abstained": false,
+   "margin": 0.1411,
+   "uncertain": false,
+   "routed_opd": "opd_gastroenterology",
+   "keyword_opds": []
+  },
+  {
+   "id": "te_05",
+   "lang": "te",
+   "query": "రెండు వారాలుగా దగ్గు, కఫంలో రక్తం, సాయంత్రం జ్వరం",
+   "gold_opd": "opd_pulmonology",
+   "pred_opd": "opd_pulmonology",
+   "opd_rank": 1,
+   "gold_condition": "cond_tuberculosis",
+   "pred_condition": "cond_tuberculosis",
+   "condition_rank": 1,
+   "top_score": 0.7975,
+   "abstained": false,
+   "margin": 0.1153,
+   "uncertain": false,
+   "routed_opd": "opd_pulmonology",
+   "keyword_opds": []
+  },
+  {
+   "id": "te_06",
+   "lang": "te",
+   "query": "తీవ్ర జ్వరం, ఒళ్ళు నొప్పులు, కళ్ల వెనుక నొప్పి, దద్దుర్లు",
+   "gold_opd": "opd_general_medicine",
+   "pred_opd": "opd_general_medicine",
+   "opd_rank": 1,
+   "gold_condition": "cond_dengue",
+   "pred_condition": "cond_dengue",
+   "condition_rank": 1,
+   "top_score": 0.761,
+   "abstained": false,
+   "margin": 0.0625,
+   "uncertain": false,
+   "routed_opd": "opd_general_medicine",
+   "keyword_opds": []
+  },
+  {
+   "id": "te_07",
+   "lang": "te",
+   "query": "మోకాలి నొప్పి, మెట్లు ఎక్కలేకపోతున్నాను, వయసు 60",
+   "gold_opd": "opd_orthopedics",
+   "pred_opd": "opd_orthopedics",
+   "opd_rank": 1,
+   "gold_condition": "cond_knee_osteoarthritis",
+   "pred_condition": "cond_knee_osteoarthritis",
+   "condition_rank": 1,
+   "top_score": 0.7043,
+   "abstained": false,
+   "margin": 0.0764,
+   "uncertain": false,
+   "routed_opd": "opd_orthopedics",
+   "keyword_opds": []
+  },
+  {
+   "id": "te_08",
+   "lang": "te",
+   "query": "ఎప్పుడూ దిగులుగా ఉంటుంది, ఏ పనీ చేయాలనిపించదు, నిద్ర పట్టదు",
+   "gold_opd": "opd_psychiatry",
+   "pred_opd": "opd_psychiatry",
+   "opd_rank": 1,
+   "gold_condition": "cond_depression",
+   "pred_condition": "cond_depression",
+   "condition_rank": 1,
+   "top_score": 0.6872,
+   "abstained": false,
+   "margin": 0.0708,
+   "uncertain": false,
+   "routed_opd": "opd_psychiatry",
+   "keyword_opds": []
+  },
+  {
+   "id": "hg_01",
+   "lang": "hinglish",
+   "query": "mujhe 3 din se tez bukhar hai aur badan mein bahut dard hai, platelets kam aaye",
+   "gold_opd": "opd_general_medicine",
+   "pred_opd": "opd_general_medicine",
+   "opd_rank": 1,
+   "gold_condition": "cond_dengue",
+   "pred_condition": "cond_dengue",
+   "condition_rank": 1,
+   "top_score": 0.6888,
+   "abstained": false,
+   "margin": 0.0388,
+   "uncertain": false,
+   "routed_opd": "opd_general_medicine",
+   "keyword_opds": [
+    "opd_general_medicine"
+   ]
+  },
+  {
+   "id": "hg_02",
+   "lang": "hinglish",
+   "query": "khana khane ke baad pet mein jalan aur khatte dakar aate hain",
+   "gold_opd": "opd_gastroenterology",
+   "pred_opd": "opd_gastroenterology",
+   "opd_rank": 1,
+   "gold_condition": "cond_gerd",
+   "pred_condition": "cond_gerd",
+   "condition_rank": 1,
+   "top_score": 0.7732,
+   "abstained": false,
+   "margin": 0.1664,
+   "uncertain": false,
+   "routed_opd": "opd_gastroenterology",
+   "keyword_opds": [
+    "opd_gastroenterology"
+   ]
+  },
+  {
+   "id": "hg_03",
+   "lang": "hinglish",
+   "query": "sugar badha hua hai, bahut pyaas lagti hai aur baar baar peshab",
+   "gold_opd": "opd_endocrinology",
+   "pred_opd": "opd_endocrinology",
+   "opd_rank": 1,
+   "gold_condition": "cond_type2_diabetes",
+   "pred_condition": "cond_type2_diabetes",
+   "condition_rank": 1,
+   "top_score": 0.7709,
+   "abstained": false,
+   "margin": 0.1356,
+   "uncertain": false,
+   "routed_opd": "opd_endocrinology",
+   "keyword_opds": [
+    "opd_urology",
+    "opd_endocrinology"
+   ]
+  },
+  {
+   "id": "hg_04",
+   "lang": "hinglish",
+   "query": "daant mein keeda laga hai, raat ko bahut dard hota hai",
+   "gold_opd": "opd_dental",
+   "pred_opd": "opd_dental",
+   "opd_rank": 1,
+   "gold_condition": "cond_dental_caries",
+   "pred_condition": "cond_dental_caries",
+   "condition_rank": 1,
+   "top_score": 0.7728,
+   "abstained": false,
+   "margin": 0.1824,
+   "uncertain": false,
+   "routed_opd": "opd_dental",
+   "keyword_opds": [
+    "opd_dental"
+   ]
+  },
+  {
+   "id": "hg_05",
+   "lang": "hinglish",
+   "query": "aankh laal hai aur chipchipa paani aa raha hai, subah aankh chipak jaati hai",
+   "gold_opd": "opd_ophthalmology",
+   "pred_opd": "opd_ophthalmology",
+   "opd_rank": 1,
+   "gold_condition": "cond_conjunctivitis",
+   "pred_condition": "cond_conjunctivitis",
+   "condition_rank": 1,
+   "top_score": 0.7859,
+   "abstained": false,
+   "margin": 0.1851,
+   "uncertain": false,
+   "routed_opd": "opd_ophthalmology",
+   "keyword_opds": [
+    "opd_ophthalmology"
+   ]
+  },
+  {
+   "id": "hg_06",
+   "lang": "hinglish",
+   "query": "kamar ke side mein bahut tez dard jo neeche jaata hai, peshab mein jalan",
+   "gold_opd": "opd_urology",
+   "pred_opd": "opd_urology",
+   "opd_rank": 1,
+   "gold_condition": "cond_kidney_stone",
+   "pred_condition": "cond_low_back_pain",
+   "condition_rank": 2,
+   "top_score": 0.7007,
+   "abstained": false,
+   "margin": 0.0064,
+   "uncertain": false,
+   "routed_opd": "opd_urology",
+   "keyword_opds": [
+    "opd_urology"
+   ]
+  },
+  {
+   "id": "hg_07",
+   "lang": "hinglish",
+   "query": "baby ko 2 din se loose motion ho rahe hain, 1 saal ka hai",
+   "gold_opd": "opd_pediatrics",
+   "pred_opd": "opd_pediatrics",
+   "opd_rank": 1,
+   "gold_condition": "cond_child_diarrhoea",
+   "pred_condition": "cond_child_diarrhoea",
+   "condition_rank": 1,
+   "top_score": 0.6998,
+   "abstained": false,
+   "margin": 0.0914,
+   "uncertain": false,
+   "routed_opd": "opd_pediatrics",
+   "keyword_opds": [
+    "opd_gastroenterology",
+    "opd_pediatrics"
+   ]
+  },
+  {
+   "id": "hg_08",
+   "lang": "hinglish",
+   "query": "BP high rehta hai, sir bhaari lagta hai, gardan mein dard",
+   "gold_opd": "opd_cardiology",
+   "pred_opd": "opd_cardiology",
+   "opd_rank": 1,
+   "gold_condition": "cond_hypertension",
+   "pred_condition": "cond_hypertension",
+   "condition_rank": 1,
+   "top_score": 0.7847,
+   "abstained": false,
+   "margin": 0.1702,
+   "uncertain": false,
+   "routed_opd": "opd_cardiology",
+   "keyword_opds": [
+    "opd_cardiology"
+   ]
+  },
+  {
+   "id": "hg_09",
+   "lang": "hinglish",
+   "query": "kaan mein dard aur kam sunai de raha hai, kaan beh raha hai",
+   "gold_opd": "opd_ent",
+   "pred_opd": "opd_ent",
+   "opd_rank": 1,
+   "gold_condition": "cond_ear_infection",
+   "pred_condition": "cond_ear_infection",
+   "condition_rank": 1,
+   "top_score": 0.7789,
+   "abstained": false,
+   "margin": 0.0986,
+   "uncertain": false,
+   "routed_opd": "opd_ent",
+   "keyword_opds": [
+    "opd_ent"
+   ]
+  }
+ ],
+ "messy_heldout": {
+  "available": true,
+  "n": 20,
+  "n_scored": 17,
+  "opd": {
+   "top1": 0.8823529411764706,
+   "recall3": 1.0,
+   "mrr": 0.9313725490196078
+  },
+  "condition": {
+   "top1": 0.6470588235294118,
+   "recall3": 0.8823529411764706,
+   "mrr": 0.7453208556149732
+  },
+  "false_abstain_rate": 0.11764705882352941,
+  "routed_accuracy": 0.8235294117647058,
+  "vague_n": 3,
+  "vague_abstain_rate": 1.0,
+  "rows": [
+   {
+    "id": "mx_01",
+    "lang": "messy",
+    "query": "sir dard bahut jyada hai ek taraf, roshni se problem hoti h",
+    "gold_opd": "opd_neurology",
+    "pred_opd": "opd_neurology",
+    "routed_opd": "opd_neurology",
+    "top_score": 0.7137,
+    "margin": 0.0687,
+    "abstained": false,
+    "uncertain": false,
+    "opd_rank": 1,
+    "condition_rank": 1
+   },
+   {
+    "id": "mx_02",
+    "lang": "messy",
+    "query": "sugr bdh gya h, pyas bht lgti h",
+    "gold_opd": "opd_endocrinology",
+    "pred_opd": "opd_endocrinology",
+    "routed_opd": "opd_endocrinology",
+    "top_score": 0.6795,
+    "margin": 0.0068,
+    "abstained": false,
+    "uncertain": false,
+    "opd_rank": 1,
+    "condition_rank": 3
+   },
+   {
+    "id": "mx_03",
+    "lang": "messy",
+    "query": "आंख में कचरा जैसा लगता है aur laal ho gayi hai",
+    "gold_opd": "opd_ophthalmology",
+    "pred_opd": "opd_ophthalmology",
+    "routed_opd": "opd_ophthalmology",
+    "top_score": 0.7459,
+    "margin": 0.1393,
+    "abstained": false,
+    "uncertain": false,
+    "opd_rank": 1,
+    "condition_rank": 1
+   },
+   {
+    "id": "mx_04",
+    "lang": "messy",
+    "query": "ghutno me dard, sidhi chadne me taklif",
+    "gold_opd": "opd_orthopedics",
+    "pred_opd": "opd_orthopedics",
+    "routed_opd": "opd_orthopedics",
+    "top_score": 0.6925,
+    "margin": 0.0271,
+    "abstained": false,
+    "uncertain": false,
+    "opd_rank": 1,
+    "condition_rank": 22
+   },
+   {
+    "id": "mx_05",
+    "lang": "messy",
+    "query": "khasi 3 hafte se, balgam me khoon aya",
+    "gold_opd": "opd_pulmonology",
+    "pred_opd": "opd_pulmonology",
+    "routed_opd": "opd_pulmonology",
+    "top_score": 0.7053,
+    "margin": 0.0543,
+    "abstained": false,
+    "uncertain": false,
+    "opd_rank": 1,
+    "condition_rank": 1
+   },
+   {
+    "id": "mx_06",
+    "lang": "messy",
+    "query": "बच्चे को loose motion और ulti",
+    "gold_opd": "opd_pediatrics",
+    "pred_opd": "opd_pediatrics",
+    "routed_opd": "opd_pediatrics",
+    "top_score": 0.7575,
+    "margin": 0.0376,
+    "abstained": false,
+    "uncertain": false,
+    "opd_rank": 1,
+    "condition_rank": 1
+   },
+   {
+    "id": "mx_07",
+    "lang": "messy",
+    "query": "periods time pe nahi aate, chehre pe baal",
+    "gold_opd": "opd_obgyn",
+    "pred_opd": "opd_obgyn",
+    "routed_opd": "opd_obgyn",
+    "top_score": 0.6811,
+    "margin": 0.078,
+    "abstained": false,
+    "uncertain": false,
+    "opd_rank": 1,
+    "condition_rank": 1
+   },
+   {
+    "id": "mx_08",
+    "lang": "messy",
+    "query": "daat me thanda lagta h, keeda",
+    "gold_opd": "opd_dental",
+    "pred_opd": "opd_dental",
+    "routed_opd": "opd_dental",
+    "top_score": 0.6764,
+    "margin": 0.0048,
+    "abstained": false,
+    "uncertain": false,
+    "opd_rank": 1,
+    "condition_rank": 3
+   },
+   {
+    "id": "mx_09",
+    "lang": "messy",
+    "query": "peshab me jalan, kamar ke side me dard, pathri?",
+    "gold_opd": "opd_urology",
+    "pred_opd": "opd_urology",
+    "routed_opd": "opd_urology",
+    "top_score": 0.6884,
+    "margin": 0.0477,
+    "abstained": false,
+    "uncertain": false,
+    "opd_rank": 1,
+    "condition_rank": 1
+   },
+   {
+    "id": "mx_10",
+    "lang": "messy",
+    "query": "kaan se peep aa raha, sunai kam",
+    "gold_opd": "opd_ent",
+    "pred_opd": "opd_ent",
+    "routed_opd": "opd_ent",
+    "top_score": 0.727,
+    "margin": 0.0952,
+    "abstained": false,
+    "uncertain": false,
+    "opd_rank": 1,
+    "condition_rank": 1
+   },
+   {
+    "id": "mx_11",
+    "lang": "messy",
+    "query": "kuch theek nahi lag raha yaar",
+    "gold_opd": "opd_general_medicine",
+    "pred_opd": "opd_psychiatry",
+    "routed_opd": "opd_general_medicine",
+    "top_score": 0.6186,
+    "margin": 0.0024,
+    "abstained": true,
+    "uncertain": false
+   },
+   {
+    "id": "mx_12",
+    "lang": "messy",
+    "query": "body weird feel ho rahi hai",
+    "gold_opd": "opd_general_medicine",
+    "pred_opd": "opd_psychiatry",
+    "routed_opd": "opd_general_medicine",
+    "top_score": 0.6507,
+    "margin": 0.0064,
+    "abstained": true,
+    "uncertain": false
+   },
+   {
+    "id": "mx_13",
+    "lang": "messy",
+    "query": "mujhe ajeeb sa lagta hai kabhi kabhi",
+    "gold_opd": "opd_general_medicine",
+    "pred_opd": "opd_psychiatry",
+    "routed_opd": "opd_general_medicine",
+    "top_score": 0.6536,
+    "margin": 0.0163,
+    "abstained": true,
+    "uncertain": false
+   },
+   {
+    "id": "mx_14",
+    "lang": "messy",
+    "query": "2 din se loose motion ho rahe hain",
+    "gold_opd": "opd_gastroenterology",
+    "pred_opd": "opd_gastroenterology",
+    "routed_opd": "opd_general_medicine",
+    "top_score": 0.6376,
+    "margin": 0.0019,
+    "abstained": true,
+    "uncertain": false,
+    "opd_rank": 1,
+    "condition_rank": 1
+   },
+   {
+    "id": "mx_15",
+    "lang": "messy",
+    "query": "subah se pet kharab hai, baar baar toilet jaana pad raha",
+    "gold_opd": "opd_gastroenterology",
+    "pred_opd": "opd_gastroenterology",
+    "routed_opd": "opd_gastroenterology",
+    "top_score": 0.6912,
+    "margin": 0.0064,
+    "abstained": false,
+    "uncertain": false,
+    "opd_rank": 1,
+    "condition_rank": 2
+   },
+   {
+    "id": "mx_16",
+    "lang": "messy",
+    "query": "kal se julab lagle aahet ani ulti hote",
+    "gold_opd": "opd_gastroenterology",
+    "pred_opd": "opd_pulmonology",
+    "routed_opd": "opd_general_medicine",
+    "top_score": 0.6534,
+    "margin": 0.0136,
+    "abstained": true,
+    "uncertain": false,
+    "opd_rank": 3,
+    "condition_rank": 8
+   },
+   {
+    "id": "mx_17",
+    "lang": "messy",
+    "query": "peshab karte waqt jalan hoti hai, baar baar jana padta hai",
+    "gold_opd": "opd_urology",
+    "pred_opd": "opd_urology",
+    "routed_opd": "opd_urology",
+    "top_score": 0.7228,
+    "margin": 0.0506,
+    "abstained": false,
+    "uncertain": false,
+    "opd_rank": 1,
+    "condition_rank": 1
+   },
+   {
+    "id": "mx_18",
+    "lang": "messy",
+    "query": "sardi zukam aur halka bukhar 2 din se",
+    "gold_opd": "opd_general_medicine",
+    "pred_opd": "opd_general_medicine",
+    "routed_opd": "opd_general_medicine",
+    "top_score": 0.7008,
+    "margin": 0.0027,
+    "abstained": false,
+    "uncertain": false,
+    "opd_rank": 1,
+    "condition_rank": 1
+   },
+   {
+    "id": "mx_19",
+    "lang": "messy",
+    "query": "gardan akad gayi hai, haath me jhunjhuni",
+    "gold_opd": "opd_physiotherapy",
+    "pred_opd": "opd_physiotherapy",
+    "routed_opd": "opd_physiotherapy",
+    "top_score": 0.6945,
+    "margin": 0.0636,
+    "abstained": false,
+    "uncertain": false,
+    "opd_rank": 1,
+    "condition_rank": 1
+   },
+   {
+    "id": "mx_20",
+    "lang": "messy",
+    "query": "dast aur ulti dono ho rahe hain kal raat se",
+    "gold_opd": "opd_gastroenterology",
+    "pred_opd": "opd_pulmonology",
+    "routed_opd": "opd_pulmonology",
+    "top_score": 0.6928,
+    "margin": 0.024,
+    "abstained": false,
+    "uncertain": false,
+    "opd_rank": 2,
+    "condition_rank": 3
+   }
+  ]
+ },
+ "real_users": null,
+ "calibration": {
+  "abstain": [
+   {
+    "t": 0.3,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.31,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.32,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.33,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.34,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.35,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.36,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.37,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.38,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.39,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.4,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.41,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.42,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.43,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.44,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.45,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.46,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.47,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.48,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.49,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.5,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.51,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.52,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.53,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.54,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.55,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.56,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.57,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.58,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.59,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.6,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.61,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.0
+   },
+   {
+    "t": 0.62,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.3333333333333333
+   },
+   {
+    "t": 0.63,
+    "coverage": 1.0,
+    "answered_accuracy": 0.9104477611940298,
+    "vague_abstain": 0.3333333333333333
+   },
+   {
+    "t": 0.64,
+    "coverage": 0.9701492537313433,
+    "answered_accuracy": 0.9076923076923077,
+    "vague_abstain": 0.3333333333333333
+   },
+   {
+    "t": 0.65,
+    "coverage": 0.9701492537313433,
+    "answered_accuracy": 0.9076923076923077,
+    "vague_abstain": 0.3333333333333333
+   },
+   {
+    "t": 0.66,
+    "coverage": 0.9552238805970149,
+    "answered_accuracy": 0.921875,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.67,
+    "coverage": 0.9253731343283582,
+    "answered_accuracy": 0.9193548387096774,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.68,
+    "coverage": 0.8955223880597015,
+    "answered_accuracy": 0.9166666666666666,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.69,
+    "coverage": 0.835820895522388,
+    "answered_accuracy": 0.9107142857142857,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.7,
+    "coverage": 0.7014925373134329,
+    "answered_accuracy": 0.9574468085106383,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.71,
+    "coverage": 0.6417910447761194,
+    "answered_accuracy": 0.9534883720930233,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.72,
+    "coverage": 0.5522388059701493,
+    "answered_accuracy": 0.9459459459459459,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.73,
+    "coverage": 0.40298507462686567,
+    "answered_accuracy": 1.0,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.74,
+    "coverage": 0.40298507462686567,
+    "answered_accuracy": 1.0,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.75,
+    "coverage": 0.34328358208955223,
+    "answered_accuracy": 1.0,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.76,
+    "coverage": 0.2537313432835821,
+    "answered_accuracy": 1.0,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.77,
+    "coverage": 0.22388059701492538,
+    "answered_accuracy": 1.0,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.78,
+    "coverage": 0.13432835820895522,
+    "answered_accuracy": 1.0,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.79,
+    "coverage": 0.07462686567164178,
+    "answered_accuracy": 1.0,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.8,
+    "coverage": 0.029850746268656716,
+    "answered_accuracy": 1.0,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.81,
+    "coverage": 0.029850746268656716,
+    "answered_accuracy": 1.0,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.82,
+    "coverage": 0.0,
+    "answered_accuracy": null,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.83,
+    "coverage": 0.0,
+    "answered_accuracy": null,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.84,
+    "coverage": 0.0,
+    "answered_accuracy": null,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.85,
+    "coverage": 0.0,
+    "answered_accuracy": null,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.86,
+    "coverage": 0.0,
+    "answered_accuracy": null,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.87,
+    "coverage": 0.0,
+    "answered_accuracy": null,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.88,
+    "coverage": 0.0,
+    "answered_accuracy": null,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.89,
+    "coverage": 0.0,
+    "answered_accuracy": null,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.9,
+    "coverage": 0.0,
+    "answered_accuracy": null,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.91,
+    "coverage": 0.0,
+    "answered_accuracy": null,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.92,
+    "coverage": 0.0,
+    "answered_accuracy": null,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.93,
+    "coverage": 0.0,
+    "answered_accuracy": null,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.94,
+    "coverage": 0.0,
+    "answered_accuracy": null,
+    "vague_abstain": 1.0
+   },
+   {
+    "t": 0.95,
+    "coverage": 0.0,
+    "answered_accuracy": null,
+    "vague_abstain": 1.0
+   }
+  ],
+  "red_flag": [
+   {
+    "t": 0.3,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.31,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.32,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.33,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.34,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.35,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.36,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.37,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.38,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.39,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.4,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.41,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.42,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.43,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.44,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.45,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.46,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.47,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.48,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.49,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.5,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.51,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.52,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.53,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.54,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.55,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.56,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.57,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.58,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.59,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.6,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.61,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.62,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.63,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.64,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.65,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.66,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.67,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.68,
+    "recall": 1.0,
+    "false_alarm": 1.0
+   },
+   {
+    "t": 0.69,
+    "recall": 1.0,
+    "false_alarm": 0.98
+   },
+   {
+    "t": 0.7,
+    "recall": 1.0,
+    "false_alarm": 0.96
+   },
+   {
+    "t": 0.71,
+    "recall": 1.0,
+    "false_alarm": 0.92
+   },
+   {
+    "t": 0.72,
+    "recall": 1.0,
+    "false_alarm": 0.84
+   },
+   {
+    "t": 0.73,
+    "recall": 1.0,
+    "false_alarm": 0.74
+   },
+   {
+    "t": 0.74,
+    "recall": 0.9230769230769231,
+    "false_alarm": 0.62
+   },
+   {
+    "t": 0.75,
+    "recall": 0.9230769230769231,
+    "false_alarm": 0.42
+   },
+   {
+    "t": 0.76,
+    "recall": 0.9230769230769231,
+    "false_alarm": 0.26
+   },
+   {
+    "t": 0.77,
+    "recall": 0.7692307692307693,
+    "false_alarm": 0.22
+   },
+   {
+    "t": 0.78,
+    "recall": 0.6153846153846154,
+    "false_alarm": 0.12
+   },
+   {
+    "t": 0.79,
+    "recall": 0.5384615384615384,
+    "false_alarm": 0.04
+   },
+   {
+    "t": 0.8,
+    "recall": 0.46153846153846156,
+    "false_alarm": 0.02
+   },
+   {
+    "t": 0.81,
+    "recall": 0.23076923076923078,
+    "false_alarm": 0.02
+   },
+   {
+    "t": 0.82,
+    "recall": 0.23076923076923078,
+    "false_alarm": 0.0
+   },
+   {
+    "t": 0.83,
+    "recall": 0.07692307692307693,
+    "false_alarm": 0.0
+   },
+   {
+    "t": 0.84,
+    "recall": 0.07692307692307693,
+    "false_alarm": 0.0
+   },
+   {
+    "t": 0.85,
+    "recall": 0.07692307692307693,
+    "false_alarm": 0.0
+   },
+   {
+    "t": 0.86,
+    "recall": 0.07692307692307693,
+    "false_alarm": 0.0
+   },
+   {
+    "t": 0.87,
+    "recall": 0.07692307692307693,
+    "false_alarm": 0.0
+   },
+   {
+    "t": 0.88,
+    "recall": 0.07692307692307693,
+    "false_alarm": 0.0
+   },
+   {
+    "t": 0.89,
+    "recall": 0.0,
+    "false_alarm": 0.0
+   },
+   {
+    "t": 0.9,
+    "recall": 0.0,
+    "false_alarm": 0.0
+   },
+   {
+    "t": 0.91,
+    "recall": 0.0,
+    "false_alarm": 0.0
+   },
+   {
+    "t": 0.92,
+    "recall": 0.0,
+    "false_alarm": 0.0
+   },
+   {
+    "t": 0.93,
+    "recall": 0.0,
+    "false_alarm": 0.0
+   },
+   {
+    "t": 0.94,
+    "recall": 0.0,
+    "false_alarm": 0.0
+   },
+   {
+    "t": 0.95,
+    "recall": 0.0,
+    "false_alarm": 0.0
+   }
+  ],
+  "recall_with_keywords": 0.7692307692307693,
+  "two_tier": {
+   "red": 0.81,
+   "caution": 0.76,
+   "emergency_red_or_amber": 1.0,
+   "emergency_red": 0.7692307692307693,
+   "routine_amber": 0.24,
+   "routine_red": 0.02
+  },
+  "chosen": {
+   "red_flag": 0.81,
+   "caution": 0.76,
+   "abstain": 0.67,
+   "margin": 0.015
+  },
+  "n_answerable": 67,
+  "n_vague": 3,
+  "n_emergency": 13,
+  "n_routine": 50
+ },
+ "cross_lingual": {
+  "points": [
+   {
+    "concept": "Acidity after meals",
+    "lang": "English",
+    "text": "Burning in my chest after eating and sour burps",
+    "x": -0.07899361848831177,
+    "y": 0.4990064203739166
+   },
+   {
+    "concept": "Acidity after meals",
+    "lang": "Hindi",
+    "text": "खाना खाने के बाद सीने में जलन और खट्टी डकार",
+    "x": -0.08334062248468399,
+    "y": 0.5100446939468384
+   },
+   {
+    "concept": "Acidity after meals",
+    "lang": "Marathi",
+    "text": "जेवणानंतर छातीत जळजळ आणि आंबट ढेकर",
+    "x": -0.05881215259432793,
+    "y": 0.4908135235309601
+   },
+   {
+    "concept": "Acidity after meals",
+    "lang": "Tamil",
+    "text": "சாப்பிட்ட பிறகு நெஞ்செரிச்சல் மற்றும் புளிப்பு ஏப்பம்",
+    "x": -0.07776981592178345,
+    "y": 0.5158951878547668
+   },
+   {
+    "concept": "Acidity after meals",
+    "lang": "Bengali",
+    "text": "খাওয়ার পর বুক জ্বালা আর টক ঢেকুর",
+    "x": -0.03906846418976784,
+    "y": 0.4531242847442627
+   },
+   {
+    "concept": "Acidity after meals",
+    "lang": "Telugu",
+    "text": "తిన్న తర్వాత ఛాతీలో మంట, పుల్లని త్రేనుపులు",
+    "x": -0.06213768199086189,
+    "y": 0.43073558807373047
+   },
+   {
+    "concept": "Acidity after meals",
+    "lang": "Hinglish",
+    "text": "khane ke baad seene mein jalan aur khatti dakar",
+    "x": -0.03626948967576027,
+    "y": 0.3516535460948944
+   },
+   {
+    "concept": "Fever with body ache",
+    "lang": "English",
+    "text": "High fever for three days with severe body ache",
+    "x": -0.16047364473342896,
+    "y": -0.17498530447483063
+   },
+   {
+    "concept": "Fever with body ache",
+    "lang": "Hindi",
+    "text": "तीन दिन से तेज़ बुखार और बदन में बहुत दर्द",
+    "x": -0.13140712678432465,
+    "y": -0.13773973286151886
+   },
+   {
+    "concept": "Fever with body ache",
+    "lang": "Marathi",
+    "text": "तीन दिवसांपासून खूप ताप आणि अंगदुखी",
+    "x": -0.14965441823005676,
+    "y": -0.11150703579187393
+   },
+   {
+    "concept": "Fever with body ache",
+    "lang": "Tamil",
+    "text": "மூன்று நாட்களாக கடுமையான காய்ச்சல், உடல் வலி",
+    "x": -0.1650116741657257,
+    "y": -0.21731074154376984
+   },
+   {
+    "concept": "Fever with body ache",
+    "lang": "Bengali",
+    "text": "তিন দিন ধরে খুব জ্বর আর গা ব্যথা",
+    "x": -0.13405145704746246,
+    "y": -0.14833635091781616
+   },
+   {
+    "concept": "Fever with body ache",
+    "lang": "Telugu",
+    "text": "మూడు రోజులుగా తీవ్ర జ్వరం, ఒళ్ళు నొప్పులు",
+    "x": -0.14912019670009613,
+    "y": -0.1454354077577591
+   },
+   {
+    "concept": "Fever with body ache",
+    "lang": "Hinglish",
+    "text": "teen din se tez bukhar aur badan mein bahut dard",
+    "x": -0.046672411262989044,
+    "y": -0.012279610149562359
+   },
+   {
+    "concept": "Cough with blood",
+    "lang": "English",
+    "text": "Cough for two weeks with blood in the sputum",
+    "x": -0.32402580976486206,
+    "y": -0.26379185914993286
+   },
+   {
+    "concept": "Cough with blood",
+    "lang": "Hindi",
+    "text": "दो हफ्ते से खांसी और बलगम में खून",
+    "x": -0.3569459915161133,
+    "y": -0.22717532515525818
+   },
+   {
+    "concept": "Cough with blood",
+    "lang": "Marathi",
+    "text": "दोन आठवड्यांपासून खोकला आणि बेडक्यात रक्त",
+    "x": -0.29505109786987305,
+    "y": -0.1775835007429123
+   },
+   {
+    "concept": "Cough with blood",
+    "lang": "Tamil",
+    "text": "இரண்டு வாரமாக இருமல், சளியில் இரத்தம்",
+    "x": -0.3377469480037689,
+    "y": -0.2872452735900879
+   },
+   {
+    "concept": "Cough with blood",
+    "lang": "Bengali",
+    "text": "দুই সপ্তাহ ধরে কাশি, কফে রক্ত",
+    "x": -0.3364015221595764,
+    "y": -0.24798192083835602
+   },
+   {
+    "concept": "Cough with blood",
+    "lang": "Telugu",
+    "text": "రెండు వారాలుగా దగ్గు, కఫంలో రక్తం",
+    "x": -0.3334554135799408,
+    "y": -0.2156592160463333
+   },
+   {
+    "concept": "Cough with blood",
+    "lang": "Hinglish",
+    "text": "do hafte se khansi aur balgam mein khoon",
+    "x": -0.1813056617975235,
+    "y": -0.14354977011680603
+   },
+   {
+    "concept": "Knee pain on stairs",
+    "lang": "English",
+    "text": "Knee pain when climbing stairs",
+    "x": 0.5729413628578186,
+    "y": -0.1969481110572815
+   },
+   {
+    "concept": "Knee pain on stairs",
+    "lang": "Hindi",
+    "text": "सीढ़ियां चढ़ते समय घुटनों में दर्द",
+    "x": 0.592267632484436,
+    "y": -0.16002953052520752
+   },
+   {
+    "concept": "Knee pain on stairs",
+    "lang": "Marathi",
+    "text": "जिना चढताना गुडघेदुखी",
+    "x": 0.44287219643592834,
+    "y": -0.04592231661081314
+   },
+   {
+    "concept": "Knee pain on stairs",
+    "lang": "Tamil",
+    "text": "படி ஏறும்போது முழங்கால் வலி",
+    "x": 0.5576438307762146,
+    "y": -0.13657571375370026
+   },
+   {
+    "concept": "Knee pain on stairs",
+    "lang": "Bengali",
+    "text": "সিঁড়ি ভাঙার সময় হাঁটুতে ব্যথা",
+    "x": 0.5693686604499817,
+    "y": -0.1494709849357605
+   },
+   {
+    "concept": "Knee pain on stairs",
+    "lang": "Telugu",
+    "text": "మెట్లు ఎక్కేటప్పుడు మోకాలి నొప్పి",
+    "x": 0.5619534254074097,
+    "y": -0.08839184045791626
+   },
+   {
+    "concept": "Knee pain on stairs",
+    "lang": "Hinglish",
+    "text": "seedhi chadhte waqt ghutne mein dard",
+    "x": 0.24066808819770813,
+    "y": 0.036646079272031784
+   }
+  ],
+  "explained_variance": [
+   0.27194446325302124,
+   0.21481527388095856
+  ],
+  "mean_cos_same_symptom": 0.83745276927948,
+  "mean_cos_different_symptom": 0.5667878985404968,
+  "nearest_neighbour_same_symptom": 1.0
+ }
+}
