@@ -25,7 +25,7 @@ ArogyaDisha bridges both directions with a single multilingual embedding model:
 ## 2. Why pure embeddings beat LLMs for clinical triage (zero-hallucination safety)
 
 1. **Nothing is generated.** Every sentence the citizen sees was written into the knowledge base in advance and can be reviewed. The model only decides *which* reviewed card is closest. An LLM could invent a dose or a diagnosis; this system cannot.
-2. **It abstains instead of guessing.** If the best cosine similarity is below `0.52`, the portal declines to route and sends the patient to General Medicine for an examination.
+2. **It abstains instead of guessing.** If the best cosine similarity is below `0.67`, the portal declines to route and sends the patient to General Medicine for an examination.
 3. **Safety comes first and is easy to inspect.** Red-flag matching (12 emergency patterns, calibrated cosine threshold) runs before any routine suggestion. A deterministic multilingual keyword rule backs it up, so an emergency is still flagged when the semantic score falls short.
 4. **The behaviour can be audited and repeated.** The same input always gives the same output. Thresholds are numbers in `build_index.py`, not prompts.
 5. **It is cheap and runs offline.** All documents are embedded once. After that, retrieval is a matrix product that runs on a laptop or a PHC desktop, and at 256d the index is 8x smaller.
