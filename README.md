@@ -5,7 +5,7 @@
 
 Powered exclusively by **`bharatgenai/Param2-Embedding-1.4B`** (BharatGen Param 2 Embedding). No LLM, no other model.
 
-| | |
+|Resources|Link |
 |---|---|
 | **Demo video** | [Watch on Google Drive](https://drive.google.com/drive/folders/1LV-FhAvO2geW84p56d1Tu4WT1yQ0UPVU?usp=sharing) |
 | **Pitch slides** | [`extra/ArogyaDisha_pitch.pptx`](extra/ArogyaDisha_pitch.pptx) |
